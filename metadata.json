@@ -1,0 +1,6 @@
+{
+  "name": "CNT Business Partners (Pty) Ltd",
+  "description": "Empowering Businesses Through Intelligent Digital Innovation. Official corporate website of CNT Business Partners, home of CNTPartner OS Builder, CNTEstates, CNTCollect, and CNTAds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
